@@ -1,18 +1,28 @@
-My First GitHub Project
+Senpai's Developer Portfolio
 
 Hello! I'm Senpai.
 
-I'm learning programming and exploring software development.
+I'm learning Python programming and software development.
 
-My Interests
+My Projects
 
-- Python Programming
-- Telegram Bot Development
-- Artificial Intelligence
-- Web Development
+1. Smart Calculator – Python calculator.
+2. Number Guessing Game – Interactive guessing game.
+3. Password Generator – Random password generator.
+4. To-Do List App – Task management application.
+5. Telegram Welcome Bot – Telegram bot using Python.
 
-Goal
+Technologies
 
-To build useful projects and improve my coding skills.
+- Python
+- GitHub
+- Telegram Bot API
+
+My Goals
+
+- Improve Python programming skills.
+- Build useful software projects.
+- Learn Artificial Intelligence.
+- Explore Web Development.
 
 More projects coming soon!
